@@ -1,0 +1,43 @@
+-------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  C:\Users\mihani.t\Desktop\STATA_Project!\ESG_Analysis_Log.txt
+  log type:  text
+ opened on:   6 Feb 2026, 15:03:43
+
+. 
+. * 2. Run your final regression again so it gets recorded
+. xtreg ProfitMargin ESG_Overall Revenue Marketing_Intensity, fe
+
+Fixed-effects (within) regression               Number of obs     =     11,000
+Group variable: CompanyID                       Number of groups  =      1,000
+
+R-sq:                                           Obs per group:
+     within  = 0.0027                                         min =         11
+     between = 0.0023                                         avg =       11.0
+     overall = 0.0013                                         max =         11
+
+                                                F(3,9997)         =       9.15
+corr(u_i, Xb)  = -0.1231                        Prob > F          =     0.0000
+
+------------------------------------------------------------------------------
+ProfitMargin |      Coef.   Std. Err.      t    P>|t|     [95% Conf. Interval]
+-------------+----------------------------------------------------------------
+ ESG_Overall |   .0320868   .0142143     2.26   0.024     .0042239    .0599497
+     Revenue |  -.0000534   .0000132    -4.04   0.000    -.0000793   -.0000275
+Marketing_~y |   .0000109   .0000491     0.22   0.823    -.0000853    .0001072
+       _cons |   9.393454   .7689463    12.22   0.000     7.886164    10.90074
+-------------+----------------------------------------------------------------
+     sigma_u |  8.0565596
+     sigma_e |  3.7449207
+         rho |  .82232393   (fraction of variance due to u_i)
+------------------------------------------------------------------------------
+F test that all u_i=0: F(999, 9997) = 48.71                  Prob > F = 0.0000
+
+. 
+. * 3. Close the log
+. log close
+      name:  <unnamed>
+       log:  C:\Users\mihani.t\Desktop\STATA_Project!\ESG_Analysis_Log.txt
+  log type:  text
+ closed on:   6 Feb 2026, 15:03:43
+-------------------------------------------------------------------------------
